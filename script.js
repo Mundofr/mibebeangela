@@ -30,7 +30,7 @@ window.addEventListener("load", () => {
 ========================================= */
 
 const fechaDesbloqueo =
-new Date("June 10, 2026 00:00:00");
+new Date("June 10, 2026 6:00:00");
 
 function actualizarLoader(){
 
