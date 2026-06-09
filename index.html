@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feliz Cumpleaños Mi Amor ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- LOADER 
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="heart-loader">💖</div>
+
+        <h2>Cargando una sorpresa para ti...</h2>
+
+    </div>
+
+</div>
+-->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="heart-loader">💖</div>
+
+        <h2>Para Angela ❤️</h2>
+
+        <p class="loader-text">
+            Mi Reyna Hermosa he preparado una sorpresa muy especial para ti.
+        </p>
+
+        <p class="loader-date">
+            Se desbloqueará el:
+            <br>
+            <strong>10 de Junio de 2026</strong>
+        </p>
+
+        <div class="countdown-loader">
+
+            <div class="loader-card">
+                <span id="loaderDias">00</span>
+                <small>Días</small>
+            </div>
+
+            <div class="loader-card">
+                <span id="loaderHoras">00</span>
+                <small>Horas</small>
+            </div>
+
+            <div class="loader-card">
+                <span id="loaderMinutos">00</span>
+                <small>Min</small>
+            </div>
+
+            <div class="loader-card">
+                <span id="loaderSegundos">00</span>
+                <small>Seg</small>
+            </div>
+
+        </div>
+
+        <p class="loader-footer">
+            💖 Te Amo 💖
+        </p>
+
+    </div>
+
+</div>
+
+<!-- EFECTOS -->
+
+<div id="hearts-container"></div>
+<div id="stars-container"></div>
+
+<!-- MUSICA -->
+
+<audio id="musicaRomantica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- CONTENEDOR PRINCIPAL -->
+
+<div class="container">
+
+    <!-- ENCABEZADO -->
+
+    <div class="encabezado-fijo">
+
+        <h1>
+            Feliz Cumpleaños Mi Amor 💖
+        </h1>
+
+        <h2>
+            Angela Villarreal
+        </h2>
+
+        <p class="fecha">
+            10 de Junio de 1998 - 2026
+        </p>
+
+        <p class="edad">
+            🎂 28 Añitos 🎂
+        </p>
+
+
+
+
+    </div>
+
+    <!-- MENSAJE -->
+
+    <div class="mensaje-principal">
+
+        <h2>
+            Para la mujer más hermosa del universo ❤️
+        </h2>
+
+        <p>
+            Hoy quiero recordarte lo especial que eres para mí.
+        </p>
+
+    </div>
+
+    <!-- FOTO PRINCIPAL -->
+
+    <div class="imagen-principal">
+
+        <img src="bebe-india.webp" alt="Mi Reina">
+
+    </div>
+
+    <!-- BOTON -->
+
+    <button id="openLetter" class="animated-button">
+
+        <img src="love-letter.png" alt="Carta">
+
+        Abrir Mi Carta De Amor 💌
+
+    </button>
+
+    <!-- GALERIA -->
+<section class="galeria-section">
+
+    <h2>📸 Nuestros Recuerdos Más Hermosos 💖</h2>
+
+    <div class="galeria-grid">
+
+        <img src="foto1.webp" class="galeria-img" alt="Recuerdo 1">
+        <img src="foto2.webp" class="galeria-img" alt="Recuerdo 2">
+        
+    </div>
+
+</section>
+
+<!-- VISOR FULLSCREEN -->
+
+<div id="lightbox">
+
+    <span id="cerrarLightbox">
+        ✖
+    </span>
+
+    <img id="lightboxImg" alt="Imagen en pantalla completa">
+
+</div>
+
+    <!-- CARTA -->
+
+    <div class="carta" id="carta">
+
+        <div class="contenido-carta">
+
+            <h2>Mi Amor ❤️</h2>
+
+            <div id="textoCarta">
+
+                <p>
+
+Hoy es tu día y quiero recordarte lo mucho que significas para mí.
+
+Cada día a tu lado es un regalo, y en tu cumpleaños quiero celebrar tu existencia y agradecerle a la vida por ponerte en mi camino.
+
+Te has convertido en mi personita favorita, contigo quiero pasar el resto de mis días.
+
+Gracias por tu amor, tu sonrisa, tus abrazos y cada uno de los momentos más felices de mi vida.
+
+Te amo con todas las fuerzas de mi corazón, con cada partícula de mi ser y desde lo más profundo de mi alma.
+
+Podría escribir durante toda la noche y jamás terminaría de describir lo que me haces sentir.
+
+Recuerdo aquella noche bajo la luna llena esperando por ti, sin imaginar que estaba esperando a la mujer más hermosa del mundo.
+
+Y aquí seguimos...
+
+Construyendo nuestra historia.
+
+Te amo hoy.
+
+Te amaré mañana.
+
+Y te amaré por siempre.
+
+❤️❤️❤️
+
+                </p>
+
+            </div>
+
+            <p class="firma">
+
+                Con Todo Mi Amor ❤️
+                <br>
+                Tu Indio
+
+            </p>
+
+        </div>
+
+    </div>
+
+   
+        <div class="contador-box">
+
+    <h2>💖 Faltan para tu próximo cumpleaños 💖</h2>
+
+    <div class="countdown">
+
+        <div class="time-card">
+            <span id="dias">00</span>
+            <small>Días</small>
+        </div>
+
+        <div class="time-card">
+            <span id="horas">00</span>
+            <small>Horas</small>
+        </div>
+
+        <div class="time-card">
+            <span id="minutos">00</span>
+            <small>Minutos</small>
+        </div>
+
+        <div class="time-card">
+            <span id="segundos">00</span>
+            <small>Segundos</small>
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- FRASES -->
+
+    <section class="frases">
+
+        <div class="frase">
+            💖 Eres la mejor parte de mis días.
+        </div>
+
+        <div class="frase">
+            🌹 Mi lugar favorito siempre será contigo.
+        </div>
+
+        <div class="frase">
+            💘 Gracias por existir.
+        </div>
+
+    </section>
+
+    <!-- REDES -->
+
+    <div class="social-share">
+
+        <h2>
+            Compartir Esta Sorpresa 💕
+        </h2>
+
+        <a
+        id="shareWhatsapp"
+        target="_blank"
+        class="share-btn whatsapp">
+        WhatsApp
+        </a>
+
+        <a
+        id="shareFacebook"
+        target="_blank"
+        class="share-btn facebook">
+        Facebook
+        </a>
+
+        <a
+        id="shareTelegram"
+        target="_blank"
+        class="share-btn telegram">
+        Telegram
+        </a>
+
+    </div>
+
+</div>
+
+<!-- MENSAJE FINAL -->
+
+<div id="loveMessage">
+
+    Te Amo ❤️
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
